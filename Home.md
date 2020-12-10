@@ -6,4 +6,3 @@ Here I'll put use cases, how to use in your own script, and more! This is a Work
 
 <br>
 
-<p align="center">Copyright (c) 2020 Mrmagicpie</p>
